@@ -1,0 +1,1 @@
+ALTER TABLE "user" ADD COLUMN "aadhaar_verified" text DEFAULT 'no' NOT NULL;

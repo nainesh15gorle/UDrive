@@ -1,0 +1,19 @@
+meta {
+  name: events
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{BASE_URL}}/api/events
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "ash",
+    "email": "ash@gmail.com",
+    "password": "ash"
+  }
+}

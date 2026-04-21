@@ -1,0 +1,22 @@
+meta {
+  name: login
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{BASE_URL}}/api/auth/login
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJqYXRpbkBnbWFpbC5jb20ifQ.V7SKoeO14wQkaWpu3U4twrbF9fwl2-z2zbfvV37ynNM
+}
+
+body:json {
+  {
+    "email": "admin@gmail.com",
+    "password": "admin"
+  }
+}

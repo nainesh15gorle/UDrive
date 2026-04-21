@@ -1,0 +1,1 @@
+ALTER TABLE "branch" ADD COLUMN "phone" text DEFAULT '' NOT NULL;

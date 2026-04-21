@@ -1,0 +1,27 @@
+meta {
+  name: car.create
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{BASE_URL}}/api/car.create
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "brand": "Toyota",
+    "model": "Corolla",
+    "year": 2022,
+    "branch": "8272466c-6ceb-4e9a-a2ae-7b0261c57f3e",
+    "regNo": "ABC1234",
+    "ratePerHour": 20,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "seats": 5,
+    "images": ["one"]
+  }
+
+}

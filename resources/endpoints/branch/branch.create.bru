@@ -1,0 +1,19 @@
+meta {
+  name: branch.create
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{BASE_URL}}/api/branch.create
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "test branch",
+    "address": "hellow",
+    "admin": "5121b6bb-6bd3-487c-829b-4d1ed8085b78"
+  }
+}

@@ -1,0 +1,20 @@
+meta {
+  name: car request
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{BASE_URL}}/api/car.request
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "car": "7664ec74-ac34-4f9f-818d-87aba1e6f49e",
+    "from": "2024-03-04",
+    "to": "2024-04-06"
+  }
+  
+}
